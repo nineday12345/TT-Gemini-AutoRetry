@@ -1,0 +1,10 @@
+{
+  "name": "tt-gemini-auto-retry",
+  "version": "1.0.0",
+  "description": "TauriTavern / SillyTavern auto-retry extension for Google AI Studio & Vertex AI (503/429) with synthetic error-floor blocking",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}

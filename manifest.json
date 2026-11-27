@@ -1,0 +1,21 @@
+{
+  "display_name": "TT Gemini Auto-Retry",
+  "loading_order": 10,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "nineday12345",
+  "version": "1.0.0",
+  "homePage": "https://github.com/nineday12345/TT-Gemini-AutoRetry",
+  "auto_update": true,
+  "i18n": {
+    "default": "locales/zh-cn.json",
+    "zh-cn": "locales/zh-cn.json",
+    "zh-tw": "locales/zh-tw.json",
+    "en": "locales/en.json"
+  },
+  "hooks": {
+    "activate": "init"
+  }
+}
